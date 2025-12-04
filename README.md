@@ -1,20 +1,17 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+Built on Islamic Principles
+This tool does not issue fatwas. It organizes financial reality and expectations to facilitate a fair agreement (Ridā).
 
-# Run and deploy your AI Studio app
+Groom's Ability (Tāqa)
+The Qur’an (65:7) emphasizes giving according to one's means. Our model uses income and savings data to ensure the suggestion is affordable and does not burden the groom.
 
-This contains everything you need to run your app locally.
+Bride's Right (Haq)
+Islam gives the bride full freedom to request what she deems appropriate. The calculator anchors predictions to her minimum and maximum expectations to respect her agency.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1078H4MMEsRzBmLncWFv62QmuewHWPl_3
+Regional Custom (Urf)
+Islamic law acknowledges local custom (ʿurf). We adjust calculations based on the cost of living in your region to ensure relevance, without contradicting Shariah.
 
-## Run Locally
+Mutual Consent
+There is no fixed "Islamic number" for Mahr. This tool provides ranges (Simple, Balanced, Generous) to structure the conversation, leaving the final decision entirely to the couple.
 
-**Prerequisites:**  Node.js
+"The most blessed marriage is the one with the least burden." — Hadith
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`

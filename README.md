@@ -1,4 +1,4 @@
-Built on Islamic Principles
+<h1>Built on Islamic Principles</h1>  <br>
 This tool does not issue fatwas. It organizes financial reality and expectations to facilitate a fair agreement (Ridā).
 
 Groom's Ability (Tāqa)
